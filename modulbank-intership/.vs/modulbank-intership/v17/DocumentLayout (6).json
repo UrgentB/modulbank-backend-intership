@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|d:\\yandexdisk\\yandex.disk\\projects\\\u043C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0441\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\features\\wallets\\controllers\\walletcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|solutionrelative:modulbank-intership\\features\\wallets\\controllers\\walletcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|d:\\yandexdisk\\yandex.disk\\projects\\\u043C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0441\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\features\\wallets\\commandsandqueries\\queries\\getwallet\\getwalletvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|solutionrelative:modulbank-intership\\features\\wallets\\commandsandqueries\\queries\\getwallet\\getwalletvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|d:\\yandexdisk\\yandex.disk\\projects\\\u043C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0441\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\features\\wallets\\commandsandqueries\\commands\\deletewallet\\deletewalletcommandvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|solutionrelative:modulbank-intership\\features\\wallets\\commandsandqueries\\commands\\deletewallet\\deletewalletcommandvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|d:\\yandexdisk\\yandex.disk\\projects\\\u043C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0441\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\features\\wallets\\commandsandqueries\\queries\\getwallet\\getwallethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|solutionrelative:modulbank-intership\\features\\wallets\\commandsandqueries\\queries\\getwallet\\getwallethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|d:\\yandexdisk\\yandex.disk\\projects\\\u043C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0441\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\features\\wallets\\commandsandqueries\\queries\\getwallet\\getwallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|solutionrelative:modulbank-intership\\features\\wallets\\commandsandqueries\\queries\\getwallet\\getwallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|d:\\yandexdisk\\yandex.disk\\projects\\\u043C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0441\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\features\\wallets\\commandsandqueries\\commands\\deletewallet\\deletewalletcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|solutionrelative:modulbank-intership\\features\\wallets\\commandsandqueries\\commands\\deletewallet\\deletewalletcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|d:\\yandexdisk\\yandex.disk\\projects\\\u043C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0441\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\features\\wallets\\commandsandqueries\\queries\\getallwallets\\getwalletsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|solutionrelative:modulbank-intership\\features\\wallets\\commandsandqueries\\queries\\getallwallets\\getwalletsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|d:\\yandexdisk\\yandex.disk\\projects\\\u043C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0441\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\features\\wallets\\commandsandqueries\\queries\\getallwallets\\getwalletsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|solutionrelative:modulbank-intership\\features\\wallets\\commandsandqueries\\queries\\getallwallets\\getwalletsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|d:\\yandexdisk\\yandex.disk\\projects\\\u043C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0441\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\features\\wallets\\models\\walletmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7973704-0C3A-4A6B-95F7-F53A667E3C12}|modulbank-intership\\modulbank-intership.csproj|solutionrelative:modulbank-intership\\features\\wallets\\models\\walletmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeleteWalletCommandValidation.cs",
+              "DocumentMoniker": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Commands\\DeleteWallet\\DeleteWalletCommandValidation.cs",
+              "RelativeDocumentMoniker": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Commands\\DeleteWallet\\DeleteWalletCommandValidation.cs",
+              "ToolTip": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Commands\\DeleteWallet\\DeleteWalletCommandValidation.cs",
+              "RelativeToolTip": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Commands\\DeleteWallet\\DeleteWalletCommandValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T17:13:20.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetWalletValidation.cs",
+              "DocumentMoniker": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWalletValidation.cs",
+              "RelativeDocumentMoniker": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWalletValidation.cs",
+              "ToolTip": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWalletValidation.cs",
+              "RelativeToolTip": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWalletValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T17:13:11.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeleteWalletCommandHandler.cs",
+              "DocumentMoniker": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Commands\\DeleteWallet\\DeleteWalletCommandHandler.cs",
+              "RelativeDocumentMoniker": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Commands\\DeleteWallet\\DeleteWalletCommandHandler.cs",
+              "ToolTip": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Commands\\DeleteWallet\\DeleteWalletCommandHandler.cs",
+              "RelativeToolTip": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Commands\\DeleteWallet\\DeleteWalletCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T17:06:52.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetWalletHandler.cs",
+              "DocumentMoniker": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWalletHandler.cs",
+              "RelativeDocumentMoniker": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWalletHandler.cs",
+              "ToolTip": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWalletHandler.cs",
+              "RelativeToolTip": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWalletHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T17:06:26.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetWallet.cs",
+              "DocumentMoniker": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWallet.cs",
+              "RelativeDocumentMoniker": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWallet.cs",
+              "ToolTip": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWallet.cs",
+              "RelativeToolTip": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetWallet\\GetWallet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T17:05:03.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetWalletsQuery.cs",
+              "DocumentMoniker": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetAllWallets\\GetWalletsQuery.cs",
+              "RelativeDocumentMoniker": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetAllWallets\\GetWalletsQuery.cs",
+              "ToolTip": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetAllWallets\\GetWalletsQuery.cs",
+              "RelativeToolTip": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetAllWallets\\GetWalletsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T17:04:31.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetWalletsQueryHandler.cs",
+              "DocumentMoniker": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetAllWallets\\GetWalletsQueryHandler.cs",
+              "RelativeDocumentMoniker": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetAllWallets\\GetWalletsQueryHandler.cs",
+              "ToolTip": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetAllWallets\\GetWalletsQueryHandler.cs",
+              "RelativeToolTip": "modulbank-intership\\Features\\Wallets\\CommandsAndQueries\\Queries\\GetAllWallets\\GetWalletsQueryHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T17:01:39.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WalletModel.cs",
+              "DocumentMoniker": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\Models\\WalletModel.cs",
+              "RelativeDocumentMoniker": "modulbank-intership\\Features\\Wallets\\Models\\WalletModel.cs",
+              "ToolTip": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\Models\\WalletModel.cs",
+              "RelativeToolTip": "modulbank-intership\\Features\\Wallets\\Models\\WalletModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T16:59:56.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WalletController.cs",
+              "DocumentMoniker": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\Controllers\\WalletController.cs",
+              "RelativeDocumentMoniker": "modulbank-intership\\Features\\Wallets\\Controllers\\WalletController.cs",
+              "ToolTip": "D:\\YandexDisk\\Yandex.Disk\\Projects\\\u041C\u043E\u0434\u0443\u043B\u044C\u0431\u0430\u043D\u043A\u0421\u0442\u0430\u0436\u0438\u0440\u043E\u0432\u043A\u0430\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435\\modulbank-backend-intership\\modulbank-intership\\modulbank-intership\\Features\\Wallets\\Controllers\\WalletController.cs",
+              "RelativeToolTip": "modulbank-intership\\Features\\Wallets\\Controllers\\WalletController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwCMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T16:52:46.493Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
