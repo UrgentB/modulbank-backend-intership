@@ -1,0 +1,19 @@
+@modulbank_intership_HostAddress = http://localhost:32776
+
+GET {{modulbank_intership_HostAddress}}/api/Wallet
+###
+
+
+POST {{modulbank_intership_HostAddress}}/api/Wallet
+Content-Type: application/json
+{
+  "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "ownerId": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "currenceCode": "string",
+  "openDate": "2025-08-02T08:19:37.974Z",
+  "type": 0,
+  "interestRate": 0
+}
+###
+
+
